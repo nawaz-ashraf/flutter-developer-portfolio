@@ -392,38 +392,39 @@ export const projectsData: Project[] = [
     }
   },
   {
-    id: 'memocare',
-    name: 'MemoCare',
-    category: 'Productivity App',
-    tagline: 'Simple, Secure Note-taking & Task Management',
-    shortDescription: 'A clean notes and task tracker featuring fluid markdown parsing, simple reminders, and secure local-first records.',
-    description: 'MemoCare is built to eliminate mental clutter. Adhering to strict minimalism, it enables rapid note logging, checklist curation, and local reminders, giving users a lightweight, lightning-fast productivity pad that values data privacy.',
+    id: 'game-redeem-code',
+    name: 'Game Redeem Code',
+    category: 'Gaming Utility',
+    tagline: 'Instant Game Redeem Codes at Your Fingertips',
+    shortDescription: 'A fast, beautifully designed app to discover, copy, and redeem game codes for top mobile and PC games instantly.',
+    description: 'Game Redeem Code is your ultimate companion for finding and redeeming promo codes across top games. The app aggregates the latest codes in real-time, lets you copy them in a single tap, and provides step-by-step redemption guides so you never miss free rewards, skins, or in-game currency.',
     features: [
-      'Instant markdown parsing notes editor',
-      'Dynamic checklists with drag-and-drop ordering',
-      'Scheduled notifications for task reminders',
-      'Full-text search with highlighting support',
-      'Secure local data encryption via Hive'
+      'Real-time Code Aggregation for Popular Games',
+      'One-tap Copy & Redeem Workflow',
+      'Step-by-step In-game Redemption Guides',
+      'Code Validity Status & Expiry Alerts',
+      'Push Notifications for New Code Drops',
+      'Published on Google Play Store'
     ],
-    techStack: ['Flutter', 'Dart', 'Hive', 'Material Design'],
-    featureChips: ['Rich Notes', 'Reminders', 'Minimal Layout', 'Local First'],
+    techStack: ['Flutter', 'Dart', 'REST API', 'Firebase', 'AdMob', 'Material Design'],
+    featureChips: ['Redeem Codes', 'One-tap Copy', 'Push Alerts', 'AdMob Monetized'],
     challengesSolved: [
-      'Engineered an instant markdown reader/renderer on top of standard Flutter TextField, optimizing performance during large text scrolls.',
-      'Configured local notification APIs on Android, writing clean alarm managers to trigger note-reminders precisely even during device sleep states.',
-      'Crafted a beautiful card-swipe dismissal layout to archive or delete notes in single fluid swipes.'
+      'Built a robust code validation engine that checks live redemption status against game servers and marks expired codes automatically.',
+      'Implemented Firebase Cloud Messaging to push instant notifications within seconds of new codes being published.',
+      'Designed a slick copy-confirm micro-animation that gives users tactile feedback and reduces accidental redemption errors.'
     ],
     playStoreUrl: 'https://play.google.com/store',
     githubUrl: 'https://github.com',
     accentColor: 'from-cyan-500 to-indigo-500',
-    iconName: 'CheckSquare',
+    iconName: 'Gift',
     images: {
-      cover: '/images/projects/memocare/cover.png',
+      cover: '/images/projects/game-redeem-code/cover.png',
       screens: [
-        '/images/projects/memocare/1.png',
-        '/images/projects/memocare/2.png',
-        '/images/projects/memocare/3.png',
-        '/images/projects/memocare/4.png',
-        '/images/projects/memocare/5.png'
+        '/images/projects/game-redeem-code/1.png',
+        '/images/projects/game-redeem-code/2.png',
+        '/images/projects/game-redeem-code/3.png',
+        '/images/projects/game-redeem-code/4.png',
+        '/images/projects/game-redeem-code/5.png'
       ]
     },
     mockupTheme: {
