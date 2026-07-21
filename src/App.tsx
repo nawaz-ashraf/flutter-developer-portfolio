@@ -69,17 +69,17 @@ export default function App() {
 
   // Filter projects by category
   const categories = [
-    'All', 
-    'Trading Education', 
-    'Arcade Games', 
-    'Personalized News', 
-    'Motivational Quotes', 
-    'Wallpaper App', 
-    'Puzzle Game', 
-    'Productivity App', 
+    'All',
+    'Trading Education',
+    'Arcade Games',
+    'Personalized News',
+    'Motivational Quotes',
+    'Wallpaper App',
+    'Puzzle Game',
+    'Productivity App',
     'Islamic Utility'
   ];
-  
+
   const filteredProjects = activeCategoryFilter === 'All'
     ? projectsData
     : projectsData.filter(p => p.category === activeCategoryFilter);
@@ -93,23 +93,22 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#F8F7F4] text-[#1A1A1A] font-sans antialiased selection:bg-[#E63946] selection:text-white">
-      
+
       {/* 1. Header & Navigation */}
-      <nav className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
-        scrolled 
-          ? 'bg-[#F8F7F4]/95 backdrop-blur-md border-b-2 border-[#1A1A1A] py-4 shadow-sm' 
-          : 'bg-transparent py-6 border-b border-[#1A1A1A]/10'
-      }`}>
+      <nav className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${scrolled
+        ? 'bg-[#F8F7F4]/95 backdrop-blur-md border-b-2 border-[#1A1A1A] py-4 shadow-sm'
+        : 'bg-transparent py-6 border-b border-[#1A1A1A]/10'
+        }`}>
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 flex justify-between items-center">
-          
+
           {/* Logo Brand */}
-          <button 
+          <button
             onClick={() => scrollToSection(heroRef)}
             className="flex items-center gap-2 text-left focus:outline-none group"
             id="brand-logo"
           >
             <span className="text-xl font-display font-extrabold tracking-tight text-[#1A1A1A] uppercase">
-              Nawaz<span className="text-[#E63946]">.</span>
+              Nawaz Ashraf<span className="text-[#E63946]">.</span>
             </span>
           </button>
 
@@ -123,7 +122,7 @@ export default function App() {
 
           {/* Header CTA Button */}
           <div>
-            <button 
+            <button
               onClick={() => scrollToSection(contactRef)}
               className="bg-[#1A1A1A] text-white px-5 py-2.5 rounded-[6px] text-xs font-display font-bold uppercase tracking-wider hover:bg-[#E63946] transition-all duration-150 cursor-pointer border border-transparent hover:border-[#1A1A1A]/10"
               id="nav-cta-contact"
@@ -136,22 +135,22 @@ export default function App() {
       </nav>
 
       {/* 2. Hero Section */}
-      <section 
+      <section
         ref={heroRef}
         className="relative min-h-screen pt-36 pb-20 px-6 sm:px-8 lg:px-12 flex items-center overflow-hidden bg-[#F8F7F4]"
         id="hero-section"
       >
         {/* Aesthetic Minimal Grid Background */}
         <div className="absolute inset-0 bg-[radial-gradient(rgba(0,0,0,0.04)_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
-        
+
         {/* Ambient Subtle Glow */}
         <div className="absolute top-1/4 right-1/4 w-[32rem] h-[32rem] bg-[#E63946]/5 rounded-full filter blur-[100px] pointer-events-none" />
 
         <div className="max-w-4xl mx-auto w-full text-center flex flex-col items-center space-y-10 relative z-10">
-          
+
           <div className="space-y-4 flex flex-col items-center">
             {/* Status Pill */}
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
@@ -162,17 +161,17 @@ export default function App() {
             </motion.div>
 
             {/* Display Headings */}
-            <motion.h1 
+            <motion.h1
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
               className="font-display text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight text-[#1A1A1A] leading-[1.0] uppercase"
             >
-              Flutter & Mobile<br/><span className="text-[#E63946]">Architect</span>
+              Flutter & Mobile<br /><span className="text-[#E63946]">Architect</span>
             </motion.h1>
 
             {/* Sub-text description */}
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
@@ -183,20 +182,20 @@ export default function App() {
           </div>
 
           {/* Action Call-to-actions */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="flex flex-wrap justify-center gap-4"
           >
-            <button 
+            <button
               onClick={() => scrollToSection(projectsRef)}
               className="bg-[#1A1A1A] text-white hover:bg-[#E63946] px-7 py-3.5 rounded-[6px] text-xs font-display font-bold uppercase tracking-wider transition-all duration-150 cursor-pointer shadow-sm"
               id="hero-btn-view-projects"
             >
               Explore Projects
             </button>
-            <button 
+            <button
               onClick={() => scrollToSection(contactRef)}
               className="border-2 border-[#1A1A1A] text-[#1A1A1A] hover:bg-[#1A1A1A] hover:text-[#F8F7F4] px-7 py-3.5 rounded-[6px] text-xs font-display font-bold uppercase tracking-wider transition-all duration-150 cursor-pointer"
               id="hero-btn-contact-me"
@@ -206,7 +205,7 @@ export default function App() {
           </motion.div>
 
           {/* Mini Highlight Stats */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.4 }}
@@ -234,13 +233,13 @@ export default function App() {
       </section>
 
       {/* 3. Skills Section */}
-      <section 
+      <section
         ref={skillsRef}
         className="py-24 px-6 sm:px-8 lg:px-12 bg-white border-t-2 border-b-2 border-[#1A1A1A]"
         id="skills-section"
       >
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-2xl mx-auto mb-16">
             <span className="font-display text-[10px] font-bold uppercase tracking-[0.18em] text-[#E63946]">
               Core Competencies
@@ -255,7 +254,7 @@ export default function App() {
 
           {/* Organized Bento-grid Skills Category */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            
+
             {/* Core Development Card */}
             <div className="p-6 rounded-2xl bg-[#F8F7F4] border border-[#1A1A1A]/10 hover:border-[#E63946] transition-all duration-300 flex flex-col justify-between">
               <div className="space-y-4">
@@ -317,8 +316,8 @@ export default function App() {
             <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#1A1A1A]/50 block mb-4">Complete Technology Set:</span>
             <div className="flex flex-wrap justify-center gap-2">
               {techStackData.map((tech, idx) => (
-                <div 
-                  key={idx} 
+                <div
+                  key={idx}
                   className="px-3 py-1.5 bg-white border border-[#1A1A1A]/10 rounded-[8px] flex items-center gap-2 text-xs font-medium text-[#1A1A1A]/80 hover:border-[#E63946] transition-colors duration-150 cursor-default"
                 >
                   {getIcon(tech.icon, 13, "text-[#E63946]")}
@@ -332,13 +331,13 @@ export default function App() {
       </section>
 
       {/* 4. Projects Section */}
-      <section 
+      <section
         ref={projectsRef}
         className="py-24 px-6 sm:px-8 lg:px-12 bg-[#F8F7F4]"
         id="projects-section"
       >
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="font-display text-[10px] font-bold uppercase tracking-[0.18em] text-[#E63946]">
               Showcase Portfolio
@@ -346,9 +345,6 @@ export default function App() {
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[#1A1A1A] mt-3 uppercase">
               Featured <span className="text-[#E63946]">Applications</span>
             </h2>
-            <p className="text-[#1A1A1A]/70 text-sm mt-3 font-sans">
-              Interact directly with the slideshows below. Click **"Try Interactive Simulator"** on any project to try its live, fully-functional mobile simulation mockup!
-            </p>
           </div>
 
           {/* Dynamic Category Tabs */}
@@ -357,11 +353,10 @@ export default function App() {
               <button
                 key={cat}
                 onClick={() => setActiveCategoryFilter(cat)}
-                className={`px-4 py-2 rounded-[6px] text-xs font-display font-bold uppercase tracking-wider border transition-all duration-150 cursor-pointer ${
-                  activeCategoryFilter === cat
-                    ? 'bg-[#E63946] text-white border-[#E63946] shadow-md scale-[1.02]'
-                    : 'bg-white text-[#1A1A1A]/70 border-[#1A1A1A]/10 hover:text-[#1A1A1A] hover:bg-white/90'
-                }`}
+                className={`px-4 py-2 rounded-[6px] text-xs font-display font-bold uppercase tracking-wider border transition-all duration-150 cursor-pointer ${activeCategoryFilter === cat
+                  ? 'bg-[#E63946] text-white border-[#E63946] shadow-md scale-[1.02]'
+                  : 'bg-white text-[#1A1A1A]/70 border-[#1A1A1A]/10 hover:text-[#1A1A1A] hover:bg-white/90'
+                  }`}
               >
                 {cat}
               </button>
@@ -371,10 +366,10 @@ export default function App() {
           {/* Custom Project Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredProjects.map((project) => (
-              <ProjectCard 
-                key={project.id} 
-                project={project} 
-                onViewDetails={(id) => setSelectedProjectId(id)} 
+              <ProjectCard
+                key={project.id}
+                project={project}
+                onViewDetails={(id) => setSelectedProjectId(id)}
               />
             ))}
           </div>
@@ -411,9 +406,9 @@ export default function App() {
               </button>
 
               {/* Embed ProjectDetails Directly in Modal context */}
-              <ProjectDetails 
-                project={selectedProject} 
-                onBack={() => setSelectedProjectId(null)} 
+              <ProjectDetails
+                project={selectedProject}
+                onBack={() => setSelectedProjectId(null)}
               />
             </motion.div>
           </motion.div>
@@ -421,15 +416,15 @@ export default function App() {
       </AnimatePresence>
 
       {/* 6. Get in Touch Section */}
-      <section 
+      <section
         ref={contactRef}
         className="py-24 px-6 sm:px-8 lg:px-12 bg-white border-t-2 border-[#1A1A1A]"
         id="contact-section"
       >
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            
+
             {/* Left Info Column */}
             <div className="lg:col-span-5 space-y-6">
               <span className="font-display text-[10px] font-bold uppercase tracking-[0.18em] text-[#E63946]">
@@ -455,8 +450,8 @@ export default function App() {
                     </a>
                   </div>
                 </div>
-                
-                <button 
+
+                <button
                   onClick={handleCopyEmail}
                   className="w-full inline-flex items-center justify-center gap-2 text-[10px] font-display font-bold uppercase tracking-wider bg-white hover:bg-[#1A1A1A] text-[#1A1A1A] hover:text-white py-2 rounded-[6px] border border-[#1A1A1A]/10 cursor-pointer transition-all duration-150"
                   id="btn-copy-email"
@@ -479,9 +474,9 @@ export default function App() {
               <div className="space-y-2">
                 <span className="text-[10px] font-mono uppercase tracking-wider text-[#1A1A1A]/40 block">Connect via Networks:</span>
                 <div className="grid grid-cols-3 gap-2">
-                  <a 
-                    href="https://linkedin.com" 
-                    target="_blank" 
+                  <a
+                    href="https://linkedin.com"
+                    target="_blank"
                     referrerPolicy="no-referrer"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center justify-center p-3 bg-[#F8F7F4] hover:bg-[#1A1A1A] border border-[#1A1A1A]/10 rounded-[6px] text-[#1A1A1A]/70 hover:text-white transition-all duration-200"
@@ -490,9 +485,9 @@ export default function App() {
                     <span className="text-[9px] font-display font-bold uppercase tracking-wider block">LinkedIn</span>
                   </a>
 
-                  <a 
-                    href="https://github.com" 
-                    target="_blank" 
+                  <a
+                    href="https://github.com"
+                    target="_blank"
                     referrerPolicy="no-referrer"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center justify-center p-3 bg-[#F8F7F4] hover:bg-[#1A1A1A] border border-[#1A1A1A]/10 rounded-[6px] text-[#1A1A1A]/70 hover:text-white transition-all duration-200"
@@ -501,9 +496,9 @@ export default function App() {
                     <span className="text-[9px] font-display font-bold uppercase tracking-wider block">GitHub</span>
                   </a>
 
-                  <a 
-                    href="https://whatsapp.com" 
-                    target="_blank" 
+                  <a
+                    href="https://whatsapp.com"
+                    target="_blank"
                     referrerPolicy="no-referrer"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center justify-center p-3 bg-[#F8F7F4] hover:bg-[#1A1A1A] border border-[#1A1A1A]/10 rounded-[6px] text-[#1A1A1A]/70 hover:text-white transition-all duration-200"
@@ -518,28 +513,28 @@ export default function App() {
             {/* Right Interactive Contact Form */}
             <div className="lg:col-span-7 bg-[#F8F7F4] p-6 sm:p-8 rounded-2xl border border-[#1A1A1A]/10 shadow-sm relative">
               <span className="text-[10px] font-mono uppercase tracking-wider text-[#1A1A1A]/40 block mb-4">Direct Message Service</span>
-              
+
               <form onSubmit={handleFormSubmit} className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1">
                     <label className="text-[10px] font-display font-bold uppercase tracking-wider text-[#1A1A1A]/70 block">Your Name *</label>
-                    <input 
-                      type="text" 
+                    <input
+                      type="text"
                       required
                       value={formName}
                       onChange={(e) => setFormName(e.target.value)}
-                      placeholder="Jane Doe" 
+                      placeholder="Jane Doe"
                       className="w-full bg-white border border-[#1A1A1A]/10 focus:border-[#E63946] rounded-[6px] px-3.5 py-2.5 text-xs focus:outline-none transition-colors"
                     />
                   </div>
                   <div className="space-y-1">
                     <label className="text-[10px] font-display font-bold uppercase tracking-wider text-[#1A1A1A]/70 block">Email Address *</label>
-                    <input 
-                      type="email" 
+                    <input
+                      type="email"
                       required
                       value={formEmail}
                       onChange={(e) => setFormEmail(e.target.value)}
-                      placeholder="jane@example.com" 
+                      placeholder="jane@example.com"
                       className="w-full bg-white border border-[#1A1A1A]/10 focus:border-[#E63946] rounded-[6px] px-3.5 py-2.5 text-xs focus:outline-none transition-colors"
                     />
                   </div>
@@ -547,23 +542,23 @@ export default function App() {
 
                 <div className="space-y-1">
                   <label className="text-[10px] font-display font-bold uppercase tracking-wider text-[#1A1A1A]/70 block">Subject</label>
-                  <input 
-                    type="text" 
+                  <input
+                    type="text"
                     value={formSubject}
                     onChange={(e) => setFormSubject(e.target.value)}
-                    placeholder="Project Inquiry" 
+                    placeholder="Project Inquiry"
                     className="w-full bg-white border border-[#1A1A1A]/10 focus:border-[#E63946] rounded-[6px] px-3.5 py-2.5 text-xs focus:outline-none transition-colors"
                   />
                 </div>
 
                 <div className="space-y-1">
                   <label className="text-[10px] font-display font-bold uppercase tracking-wider text-[#1A1A1A]/70 block">Message Body *</label>
-                  <textarea 
+                  <textarea
                     rows={4}
                     required
                     value={formMessage}
                     onChange={(e) => setFormMessage(e.target.value)}
-                    placeholder="Tell me about your product requirements..." 
+                    placeholder="Tell me about your product requirements..."
                     className="w-full bg-white border border-[#1A1A1A]/10 focus:border-[#E63946] rounded-[6px] px-3.5 py-2.5 text-xs focus:outline-none transition-colors resize-none"
                   />
                 </div>
@@ -571,7 +566,7 @@ export default function App() {
                 {/* Success Banner */}
                 <AnimatePresence>
                   {isFormSubmitted && (
-                    <motion.div 
+                    <motion.div
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 10 }}
@@ -614,7 +609,7 @@ export default function App() {
       {/* 7. Footer */}
       <footer className="bg-[#1A1A1A] border-t-2 border-[#1A1A1A] py-12 px-6 sm:px-8 lg:px-12 text-[#F8F7F4]/60">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
-          
+
           <div>
             <div className="flex items-center justify-center md:justify-start space-x-2 mb-2">
               <span className="font-display text-lg font-bold tracking-tight text-white uppercase">
@@ -629,7 +624,7 @@ export default function App() {
           <div className="flex flex-col sm:flex-row items-center gap-6 text-xs font-mono text-[#F8F7F4]/70">
             <span>© {new Date().getFullYear()} Nawaz Dev — All Rights Reserved.</span>
             <span className="hidden sm:inline">•</span>
-            <button 
+            <button
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               className="hover:text-white hover:underline flex items-center gap-1 focus:outline-none cursor-pointer"
             >
