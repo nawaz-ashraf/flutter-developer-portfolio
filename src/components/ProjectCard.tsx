@@ -52,7 +52,7 @@ export default function ProjectCard({ project, onViewDetails }: ProjectCardProps
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 1.02 }}
             transition={{ duration: 0.25 }}
-            className="h-full w-full object-cover opacity-85 select-none pointer-events-none"
+            className="h-full w-full object-contain opacity-85 select-none pointer-events-none"
             referrerPolicy="no-referrer"
           />
         </AnimatePresence>
@@ -108,17 +108,10 @@ export default function ProjectCard({ project, onViewDetails }: ProjectCardProps
         </div>
       </div>
 
-      {/* 2. Floating App Logo overlapping the image */}
-      <div className="absolute top-[236px] left-5 z-20">
-        <div className={`w-14 h-14 rounded-2xl bg-gradient-to-tr ${project.accentColor} p-0.5 shadow-xl flex items-center justify-center border-2 border-white transform transition-transform duration-300 group-hover:scale-105`}>
-          <div className="w-full h-full rounded-[12px] bg-slate-950/15 flex items-center justify-center">
-            {getIcon(project.iconName, 26)}
-          </div>
-        </div>
-      </div>
+
 
       {/* 3. Project Body Content */}
-      <div className="px-5 pb-5 pt-8 flex-1 flex flex-col justify-between">
+      <div className="px-5 pb-5 pt-4 flex-1 flex flex-col justify-between">
         <div className="space-y-4">
           {/* Title & Tagline */}
           <div className="space-y-1">
@@ -159,15 +152,7 @@ export default function ProjectCard({ project, onViewDetails }: ProjectCardProps
         </div>
 
         {/* 4. Action Buttons Footer */}
-        <div className="pt-4 border-t border-[#1A1A1A]/10 mt-5 flex items-center justify-between">
-          <button
-            onClick={() => onViewDetails(project.id)}
-            className="text-xs font-display font-bold text-[#E63946] hover:text-[#E63946]/80 flex items-center gap-1.5 group/btn cursor-pointer uppercase tracking-wider"
-            id={`btn-details-${project.id}`}
-          >
-            Try Interactive Simulator 
-            <Icons.ArrowRight size={13} className="group-hover/btn:translate-x-0.5 transition-transform duration-150" />
-          </button>
+        <div className="pt-4 border-t border-[#1A1A1A]/10 mt-5 flex items-center justify-end">
 
           <div className="flex gap-1.5">
             <a 
