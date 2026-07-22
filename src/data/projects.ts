@@ -48,13 +48,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-emerald-500 to-teal-600',
     iconName: 'TrendingUp',
     images: {
-      cover: '/images/projects/candlestick-master/cover.png',
+      cover: './images/projects/candlestick-master/cover.png',
       screens: [
-        '/images/projects/candlestick-master/1.png',
-        '/images/projects/candlestick-master/2.png',
-        '/images/projects/candlestick-master/3.png',
-        '/images/projects/candlestick-master/4.png',
-        '/images/projects/candlestick-master/5.png'
+        './images/projects/candlestick-master/1.png',
+        './images/projects/candlestick-master/2.png',
+        './images/projects/candlestick-master/3.png',
+        './images/projects/candlestick-master/4.png',
+        './images/projects/candlestick-master/5.png'
       ]
     },
     mockupTheme: {
@@ -89,13 +89,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-amber-500 to-orange-600',
     iconName: 'Gamepad2',
     images: {
-      cover: '/images/projects/miniplay-hub/cover.png',
+      cover: './images/projects/miniplay-hub/cover.png',
       screens: [
-        '/images/projects/miniplay-hub/1.png',
-        '/images/projects/miniplay-hub/2.png',
-        '/images/projects/miniplay-hub/3.png',
-        '/images/projects/miniplay-hub/4.png',
-        '/images/projects/miniplay-hub/5.png'
+        './images/projects/miniplay-hub/1.png',
+        './images/projects/miniplay-hub/2.png',
+        './images/projects/miniplay-hub/3.png',
+        './images/projects/miniplay-hub/4.png',
+        './images/projects/miniplay-hub/5.png'
       ]
     },
     mockupTheme: {
@@ -130,13 +130,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-blue-500 to-indigo-600',
     iconName: 'Newspaper',
     images: {
-      cover: '/images/projects/newsnest/cover.png',
+      cover: './images/projects/newsnest/cover.png',
       screens: [
-        '/images/projects/newsnest/1.png',
-        '/images/projects/newsnest/2.png',
-        '/images/projects/newsnest/3.png',
-        '/images/projects/newsnest/4.png',
-        '/images/projects/newsnest/5.png'
+        './images/projects/newsnest/1.png',
+        './images/projects/newsnest/2.png',
+        './images/projects/newsnest/3.png',
+        './images/projects/newsnest/4.png',
+        './images/projects/newsnest/5.png'
       ]
     },
     mockupTheme: {
@@ -171,13 +171,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-rose-500 to-pink-600',
     iconName: 'Quote',
     images: {
-      cover: '/images/projects/quies/cover.png',
+      cover: './images/projects/quies/cover.png',
       screens: [
-        '/images/projects/quies/1.png',
-        '/images/projects/quies/2.png',
-        '/images/projects/quies/3.png',
-        '/images/projects/quies/4.png',
-        '/images/projects/quies/5.png'
+        './images/projects/quies/1.png',
+        './images/projects/quies/2.png',
+        './images/projects/quies/3.png',
+        './images/projects/quies/4.png',
+        './images/projects/quies/5.png'
       ]
     },
     mockupTheme: {
@@ -212,13 +212,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-violet-600 to-purple-600',
     iconName: 'Image',
     images: {
-      cover: '/images/projects/anime-wallpaper/cover.png',
+      cover: './images/projects/anime-wallpaper/cover.png',
       screens: [
-        '/images/projects/anime-wallpaper/1.png',
-        '/images/projects/anime-wallpaper/2.png',
-        '/images/projects/anime-wallpaper/3.png',
-        '/images/projects/anime-wallpaper/4.png',
-        '/images/projects/anime-wallpaper/5.png'
+        './images/projects/anime-wallpaper/1.png',
+        './images/projects/anime-wallpaper/2.png',
+        './images/projects/anime-wallpaper/3.png',
+        './images/projects/anime-wallpaper/4.png',
+        './images/projects/anime-wallpaper/5.png'
       ]
     },
     mockupTheme: {
@@ -253,13 +253,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-cyan-500 to-blue-600',
     iconName: 'Compass',
     images: {
-      cover: '/images/projects/arrow-puzzle/cover.png',
+      cover: './images/projects/arrow-puzzle/cover.png',
       screens: [
-        '/images/projects/arrow-puzzle/1.png',
-        '/images/projects/arrow-puzzle/2.png',
-        '/images/projects/arrow-puzzle/3.png',
-        '/images/projects/arrow-puzzle/4.png',
-        '/images/projects/arrow-puzzle/5.png'
+        './images/projects/arrow-puzzle/1.png',
+        './images/projects/arrow-puzzle/2.png',
+        './images/projects/arrow-puzzle/3.png',
+        './images/projects/arrow-puzzle/4.png',
+        './images/projects/arrow-puzzle/5.png'
       ]
     },
     mockupTheme: {
@@ -294,13 +294,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-teal-500 to-emerald-600',
     iconName: 'Shuffle',
     images: {
-      cover: '/images/projects/dot-connect/cover.png',
+      cover: './images/projects/dot-connect/cover.png',
       screens: [
-        '/images/projects/dot-connect/1.png',
-        '/images/projects/dot-connect/2.png',
-        '/images/projects/dot-connect/3.png',
-        '/images/projects/dot-connect/4.png',
-        '/images/projects/dot-connect/5.png'
+        './images/projects/dot-connect/1.png',
+        './images/projects/dot-connect/2.png',
+        './images/projects/dot-connect/3.png',
+        './images/projects/dot-connect/4.png',
+        './images/projects/dot-connect/5.png'
       ]
     },
     mockupTheme: {
@@ -335,13 +335,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-orange-500 to-amber-600',
     iconName: 'Keyboard',
     images: {
-      cover: '/images/projects/shortcut-keys-hub/cover.png',
+      cover: './images/projects/shortcut-keys-hub/cover.png',
       screens: [
-        '/images/projects/shortcut-keys-hub/1.png',
-        '/images/projects/shortcut-keys-hub/2.png',
-        '/images/projects/shortcut-keys-hub/3.png',
-        '/images/projects/shortcut-keys-hub/4.png',
-        '/images/projects/shortcut-keys-hub/5.png'
+        './images/projects/shortcut-keys-hub/1.png',
+        './images/projects/shortcut-keys-hub/2.png',
+        './images/projects/shortcut-keys-hub/3.png',
+        './images/projects/shortcut-keys-hub/4.png',
+        './images/projects/shortcut-keys-hub/5.png'
       ]
     },
     mockupTheme: {
@@ -376,13 +376,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-amber-600 to-yellow-600',
     iconName: 'Compass',
     images: {
-      cover: '/images/projects/tasbih-qibla/cover.png',
+      cover: './images/projects/tasbih-qibla/cover.png',
       screens: [
-        '/images/projects/tasbih-qibla/1.png',
-        '/images/projects/tasbih-qibla/2.png',
-        '/images/projects/tasbih-qibla/3.png',
-        '/images/projects/tasbih-qibla/4.png',
-        '/images/projects/tasbih-qibla/5.png'
+        './images/projects/tasbih-qibla/1.png',
+        './images/projects/tasbih-qibla/2.png',
+        './images/projects/tasbih-qibla/3.png',
+        './images/projects/tasbih-qibla/4.png',
+        './images/projects/tasbih-qibla/5.png'
       ]
     },
     mockupTheme: {
@@ -418,13 +418,13 @@ export const projectsData: Project[] = [
     accentColor: 'from-cyan-500 to-indigo-500',
     iconName: 'Gift',
     images: {
-      cover: '/images/projects/game-redeem-code/cover.png',
+      cover: './images/projects/game-redeem-code/cover.png',
       screens: [
-        '/images/projects/game-redeem-code/1.png',
-        '/images/projects/game-redeem-code/2.png',
-        '/images/projects/game-redeem-code/3.png',
-        '/images/projects/game-redeem-code/4.png',
-        '/images/projects/game-redeem-code/5.png'
+        './images/projects/game-redeem-code/1.png',
+        './images/projects/game-redeem-code/2.png',
+        './images/projects/game-redeem-code/3.png',
+        './images/projects/game-redeem-code/4.png',
+        './images/projects/game-redeem-code/5.png'
       ]
     },
     mockupTheme: {
